@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Machine Learning</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+  </head>
+  <body>
+    <div id="sidebar-container"></div>
+    <main class="content">
+      <p>Selecciona una herramienta del menú.</p>
+    </main>
+
+    <script type="module">
+      import { renderSidebar } from "./js/load-sidebar.js";
+      document.addEventListener("DOMContentLoaded", async () => {
+        await renderSidebar('sidebar-container');
+      })
+    </script>
+  </body>
+</html>
