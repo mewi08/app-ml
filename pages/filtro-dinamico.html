@@ -9,24 +9,29 @@
   </head>
   <body class="bg-body-tertiary">
     <div class="d-flex min-vh-100">
-      <div id="sidebar-container" class="flex-shrink-0"></div>
+      <aside class="vh-100 sticky-top bg-white border-end p-3" style="width: 260px;">
+        <a href="/index.html" class="d-block fw-semibold text-decoration-none text-body fs-5 mb-3 px-2">
+          Machine Learning
+        </a>
+        <nav class="nav nav-pills flex-column gap-1">
+          <a class="nav-link text-secondary" id="clasificador" href="/pages/clasificador-imagenes.html">Clasificador</a>
+          <a class="nav-link text-secondary" id="filtro" href="/pages/filtro-dinamico.html">Filtro</a>
+          <a class="nav-link text-secondary" id="identificador" href="/pages/identificador-rostro-partes.html">Identificador</a>
+          <a class="nav-link text-secondary" id="foto" href="/pages/tomar-foto.html">Tomar foto</a>
+        </nav>
+      </aside>
 
       <div class="flex-grow-1 d-flex flex-column">
         <nav class="navbar bg-white border-bottom">
           <div class="container-fluid">
             <span class="navbar-brand mb-0 h6 fw-semibold"
-              >FILTRO DINÁMICO - ML5</span
+              >FILTRO DINÁMICO</span
             >
           </div>
         </nav>
 
         <main class="container py-4 text-center">
-          <div
-            id="result"
-            class="d-inline-block border rounded-3 overflow-hidden bg-white mb-4"
-          ></div>
-
-          <div class="d-flex justify-content-center align-items-center gap-3">
+          <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
             <button id="btn" class="btn btn-primary">Encender</button>
 
             <div class="d-flex align-items-center gap-2">
@@ -40,6 +45,10 @@
               />
             </div>
           </div>
+          <div
+            id="result"
+            class="d-inline-block border rounded-3 overflow-hidden bg-white mb-4"
+          ></div>
         </main>
       </div>
     </div>
@@ -48,8 +57,7 @@
     <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
 
     <script type="module">
-      import { renderSidebar, setActiveSidebar } from "../js/load-sidebar.js";
-      renderSidebar("sidebar-container");
+      import { setActiveSidebar } from "../js/load-sidebar.js";
       setActiveSidebar("filtro");
     </script>
     <script src="../js/filtro-dinamico.js"></script>
