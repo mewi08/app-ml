@@ -29,12 +29,23 @@
             >
           </div>
         </nav>
+        <main class="container py-4">
+          <div class="d-flex align-items-start gap-4">
+            <div class="d-flex flex-column gap-2">
+              <img src="../images/imagen1.png" role="button" class="img-thumbnail" style="width: 70px; height: 70px; object-fit: cover;">
+              <img src="../images/imagen2.png" role="button" class="img-thumbnail" style="width: 70px; height: 70px; object-fit: cover;">
+              <img src="../images/imagen3.png" role="button" class="img-thumbnail" style="width: 70px; height: 70px; object-fit: cover;">
+            </div>
 
-        <main class="container py-4 text-center">
-
+            <div id="result" class="d-inline-block border rounded-3 overflow-hidden bg-white"></div>
+          </div>
         </main>
       </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.2/lib/p5.js"></script>
+    <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+
     <script type="module">
       import { setActiveSidebar } from "../js/load-sidebar.js";
       setActiveSidebar("clasificador");
