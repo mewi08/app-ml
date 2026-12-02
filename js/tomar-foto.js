@@ -21,6 +21,11 @@ async function draw() {
   if (hands.length == 2) {
     let left = hands[0].index_finger_tip;
     let right = hands[1].index_finger_tip;
+    
+    stroke(0);
+    strokeWeight(4);
+    line(left.x, left.y, right.x, right.y);
+
     distancia = dist(left.x, left.y, right.x, right.y);
 
     if (distancia < 20 && !fotoTomada) {
@@ -34,6 +39,11 @@ async function draw() {
 
 function takePhoto() {
   foto = video.get();
+  image(foto, 0, 0, width, height);
+  noFill();
+  stroke(255);
+  strokeWeight(50);
+  rect(0, 0, width, height);
   saveCanvas("foto", "png");
 }
 
