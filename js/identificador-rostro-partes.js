@@ -41,6 +41,9 @@ function draw() {
 function renderdrawFacePart(part) {
   if (!part) return;
   switch (part) {
+    case "faceOval":
+      drawRect("faceOval");
+      break;
     case "eyes":
       drawRect("rightEye");
       drawRect("leftEye");
